@@ -9,4 +9,7 @@ Welcome to the HRManagementSoftware-SoftwareEngineering wiki!
 * Time clocking system, when the user clocks in, when the user clocks out, we can show graphs, data across employees.
 * To-do list for the employees (will be sent by the HR)
 * Page for resigning from the company.
+
+# Landing Page:
+* Page split into two halves, inbox on the left side. Each feature would be like a box on the right side. 
 * 
