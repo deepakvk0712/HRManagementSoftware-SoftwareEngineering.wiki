@@ -24,3 +24,7 @@ There is also a notification card on the landing page that shows any unread noti
 
 Let us now see each card/component in detail:
 
+
+# Logout
+
+Once the user has completed their intended task on the portal, they can log out of the application by clicking on the "signout" button on the top right-hand corner of the screen, in the navigation bar. Upon clicking the "signout" button, the user is signed out of the application and redirected to the login page.
