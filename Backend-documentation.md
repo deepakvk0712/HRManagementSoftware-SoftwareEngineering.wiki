@@ -1,5 +1,5 @@
 
-## To run the backend, there are 2 ways:
+## Running the backend:
 <b>1) Without docker:</b> <br/>
 ```
 1. change directory to Backend 
