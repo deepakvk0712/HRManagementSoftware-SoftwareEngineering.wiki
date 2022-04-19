@@ -101,7 +101,16 @@ The profile page allows the user to update the following information:
 
 # About Page
 
+The about page shows information about the company, company policy, employee policy, core values, and mission statement of the organization. Clicking on the tabs on top of the carousel will take you to the respective page. The demonstration of the page is given below.
 
+# Attendance Page
+There are two cards on the attendance page. The card on the left allows the user to clock the time that they have worked. For this the users are required to provide the following information: 
+
+* Date (on which the attendance is being clocked)
+* Start Time
+* End Time
+
+The card on the right allows the user to get some of their on-work statistics like an average number of hours worked, the number of holidays availed, the number of days worked, the number of days absent, total hours of overtime, total hours of regular time. The user can view these stats by filtering using a "start date" and "end date".
 
 # Logout
 
