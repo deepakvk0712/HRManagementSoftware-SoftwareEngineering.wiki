@@ -76,6 +76,32 @@ This card has a link at the bottom that brings up a popup form that allows the e
 
 The form also allows the employee to leave feedback and also any parting thoughts. There are three checkbox's that the employee needs to check before he/she can resign from their position. Finally, for legal purposes, the employee is asked to enter their full name and current date.
 
+# Profile Page
+
+The profile page is very useful in any application where there are interactions between users. The profile page allows the user to update certain information as soon as there is some change. These changes are stored in the backend and are immediately available for the company to view. The profile page allows the users to check the following information:
+
+* Manager Name (Immediate manager in charge)
+* Business unit (Business unit the user belongs to)
+* Designation (Current designation of the user)
+* Productivity score (Assigned by the company)
+* Brief description about themselves
+* Team members
+
+The profile page allows the user to update the following information:
+
+* First Name
+* Last Name
+* Phone Number
+* Email Address
+* Residential Address
+* City
+* State
+* Zip code
+* Description about themselves
+
+# About Page
+
+
 
 # Logout
 
