@@ -24,6 +24,58 @@ There is also a notification card on the landing page that shows any unread noti
 
 Let us now see each card/component in detail:
 
+## Onboarding Form
+
+The form allows the user to enter information that is required for onboarding an employee. This information is stored in the backend for company records. It has the following required fields:
+
+* First Name
+* Last Name
+* Mailing Address
+* Alternate Email Address
+* Drivers License Number
+* Social Security Number
+* State ID
+* Gender
+* Race
+* Ethnicity
+* Country of citizenship
+* Nationality
+* Mobile Number
+* Prefered Pronouns
+* Prefered Joining Date
+
+## Financial Form
+
+The form allows the user to enter banking information that is needed for receiving salary and for tax purposes. This information is stored in the backend for company records. It has the following required fields:
+
+* Prefered Bank
+* Routing Number
+* Account Number
+
+The following section talks about the quick link cards provided on the landing page that allows a user to quickly request a leave or resign from his/her position in the company. Let us look at each of them in detail below:
+
+## Leave Information
+
+This card displays the number of paid and unpaid leaves that the employee currently has. At the bottom of the card, there is a link to bring up a popup form to make a new leave request. This form has the following required fields:
+
+* Subject (Summary of why the leave is being requested)
+* Description (Details of why the leave is being requested)
+* Start Date of the leave
+* End Date of the leave
+* Type of leave (Paid leave or Unpaid leave)
+
+## Resignation
+
+This card has a link at the bottom that brings up a popup form that allows the employee to resign from his/her position. This form has some exit questions and also asks the user to agree to some terms and conditions of the company. The exit questions include: 
+
+* How much would you rate the training you were given?
+* How Company helped your growth?
+* Would you recommend a friend to join this company?
+* How would you rate the product that is made at this company?
+* How would you rate your time at this company?
+
+The form also allows the employee to leave feedback and also any parting thoughts. There are three checkbox's that the employee needs to check before he/she can resign from their position. Finally, for legal purposes, the employee is asked to enter their full name and current date.
+
 
 # Logout
 
