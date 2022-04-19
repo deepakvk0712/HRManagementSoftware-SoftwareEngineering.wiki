@@ -9,7 +9,7 @@
 
 </br>
 
-<b>1) With docker:</b> <br/>
+<b>2) With docker:</b> <br/>
 ```
 1) Populate the secrets.env file as suggested
 2) Build the docker file using command
