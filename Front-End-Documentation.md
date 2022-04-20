@@ -144,6 +144,10 @@ There are two cards on the attendance page. The card on the left allows the user
 
 The card on the right allows the user to get some of their on-work statistics like an average number of hours worked, the number of holidays availed, the number of days worked, the number of days absent, total hours of overtime, total hours of regular time. The user can view these stats by filtering using a "start date" and "end date".
 
+### Filter Stats Based on Start and End Date Demo
+
+![filter-stats](https://user-images.githubusercontent.com/90729944/164342074-17bdbd3b-9015-4523-a384-f53713264b34.gif)
+
 # Payslip Page
 
 This page displays the logged in employee's all pay checks. If the employee wants to filter the pay checks based on a particular start and end date then that option is also there. In the start date and end date filter the dates can be selected and only the pay checks that fall within this start and end date are filtered and only those payslips are displayed. Also only if the employee is a manager he can view the pay check of all the employees working under him in his team. This is visible only if that login is from a manager. The manager also has the feature to update the salary of any of his team members. Only if the login is from a manager then this option is available.
