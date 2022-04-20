@@ -66,6 +66,11 @@ The form allows the user to enter banking information that is needed for receivi
 * Routing Number
 * Account Number
 
+### Financial Demo
+
+![financial](https://user-images.githubusercontent.com/90729944/164340480-8a9747be-4dd5-44df-b231-e54c49da2151.gif)
+
+
 The following section talks about the quick link cards provided on the landing page that allows a user to quickly request a leave or resign from his/her position in the company. Let us look at each of them in detail below:
 
 ## Leave Information
