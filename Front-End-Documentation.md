@@ -54,6 +54,10 @@ The form allows the user to enter information that is required for onboarding an
 * Preferred Pronouns
 * Preferred Joining Date
 
+### Onboarding Demo
+
+![onboarding](https://user-images.githubusercontent.com/90729944/164340263-6973b6b7-4fb1-4939-86e5-47dd086714da.gif)
+
 ## Financial Form
 
 The form allows the user to enter banking information that is needed for receiving salary and for tax purposes. This information is stored in the backend for company records. It has the following required fields:
