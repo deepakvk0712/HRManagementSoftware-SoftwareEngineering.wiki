@@ -127,6 +127,10 @@ The profile page allows the user to update the following information:
 
 The about page shows information about the company, company policy, employee policy, core values, and mission statement of the organization. Clicking on the tabs on top of the carousel will take you to the respective page. The demonstration of the page is given below.
 
+### About Page Demo
+
+![about-page](https://user-images.githubusercontent.com/90729944/164341379-1b443cd0-ad12-465a-921b-dc4aafd1a1fb.gif)
+
 # Attendance Page
 There are two cards on the attendance page. The card on the left allows the user to clock the time that they have worked. For this the users are required to provide the following information: 
 
