@@ -18,7 +18,7 @@ First-time users are redirected to this page from the login page to change the t
 
 ![first-login](https://user-images.githubusercontent.com/90729944/164339257-cb9b5174-ab69-471d-8902-36ac6b5e557d.gif)
 
-### First Login
+### Login Successful
 
 ![login-successful](https://user-images.githubusercontent.com/90729944/164339608-7fb78dde-481c-4e10-adc3-71bd51a69eb8.gif)
 
