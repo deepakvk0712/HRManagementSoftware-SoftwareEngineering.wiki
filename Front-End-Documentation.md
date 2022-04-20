@@ -118,6 +118,11 @@ The profile page allows the user to update the following information:
 * Zip code
 * Description about themselves
 
+### Update Profile Information
+
+![profile-update](https://user-images.githubusercontent.com/90729944/164341031-0448d3f2-2f9a-47f8-9492-c947a2657b25.gif)
+
+
 # About Page
 
 The about page shows information about the company, company policy, employee policy, core values, and mission statement of the organization. Clicking on the tabs on top of the carousel will take you to the respective page. The demonstration of the page is given below.
