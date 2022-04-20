@@ -14,6 +14,9 @@ First-time users are redirected to this page from the login page to change the t
 * Current Password
 * New Password
 
+![first-login](https://user-images.githubusercontent.com/90729944/164339257-cb9b5174-ab69-471d-8902-36ac6b5e557d.gif)
+
+
 # Dashboard Page
 
 The dashboard page is like the central hub of the user's account. It has quick links to apply for paid/unpaid leave or resign from the company. If the user is logging in for the first time and is yet to finish his/her onboarding process, the landing page will also contain two cards which on click show the onboarding form and financial form for the new employee to fill. These forms do not appear once they are submitted successfully. 
