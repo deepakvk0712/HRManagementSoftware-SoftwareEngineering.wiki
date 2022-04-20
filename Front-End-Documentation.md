@@ -138,6 +138,10 @@ There are two cards on the attendance page. The card on the left allows the user
 * Start Time
 * End Time
 
+### Submit Hours Worked Demo
+
+![submit-attendance](https://user-images.githubusercontent.com/90729944/164341701-769ff552-1047-43f1-a2fc-12f51132dd7b.gif)
+
 The card on the right allows the user to get some of their on-work statistics like an average number of hours worked, the number of holidays availed, the number of days worked, the number of days absent, total hours of overtime, total hours of regular time. The user can view these stats by filtering using a "start date" and "end date".
 
 # Payslip Page
