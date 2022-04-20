@@ -41,14 +41,14 @@ The form allows the user to enter information that is required for onboarding an
 * Country of citizenship
 * Nationality
 * Mobile Number
-* Prefered Pronouns
-* Prefered Joining Date
+* Preferred Pronouns
+* Preferred Joining Date
 
 ## Financial Form
 
 The form allows the user to enter banking information that is needed for receiving salary and for tax purposes. This information is stored in the backend for company records. It has the following required fields:
 
-* Prefered Bank
+* Preferred Bank
 * Routing Number
 * Account Number
 
@@ -111,6 +111,14 @@ There are two cards on the attendance page. The card on the left allows the user
 * End Time
 
 The card on the right allows the user to get some of their on-work statistics like an average number of hours worked, the number of holidays availed, the number of days worked, the number of days absent, total hours of overtime, total hours of regular time. The user can view these stats by filtering using a "start date" and "end date".
+
+# Payslip Page
+
+This page displays the logged in employee's all pay checks. If the employee wants to filter the pay checks based on a particular start and end date then that option is also there. In the start date and end date filter the dates can be selected and only the pay checks that fall within this start and end date are filtered and only those payslips are displayed. Also only if the employee is a manager he can view the pay check of all the employees working under him in his team. This is visible only if that login is from a manager. The manager also has the feature to update the salary of any of his team members. Only if the login is from a manager then this option is available.
+
+# Training Page
+
+This section is for all employees to take up training where the employee is required to watch certain videos and should take a quiz after completing watching the training video. To pass this quiz a score of at-least 7 is needed out of the 10 questions quiz. If the employee has already taken the quiz and got a score needed to pass the quiz then only the score is displayed. If the employee has not taken the quiz then the questions are given to select answers from the choices. Once the quiz is completed the score is calculated and displayed on the screen.
 
 # Logout
 
