@@ -160,6 +160,10 @@ This page displays the logged in employee's all pay checks. If the employee want
 
 This section is for all employees to take up training where the employee is required to watch certain videos and should take a quiz after completing watching the training video. To pass this quiz a score of at least 7 is needed out of a possible 10. If the employee has already taken the quiz and got the score needed to pass the quiz then only the score is displayed. If the employee has not taken the quiz then the questions are given to select answers from the choices. Once the quiz is completed the score is calculated and displayed on the screen.
 
+### Training Page Demo
+
+![training](https://user-images.githubusercontent.com/90729944/164343910-e79e8cdc-fcb3-4a1b-9c98-7f74cd475eca.gif)
+
 # Logout
 
 Once the user has completed their intended task on the portal, they can log out of the application by clicking on the "signout" button on the top right-hand corner of the screen, in the navigation bar. Upon clicking the "signout" button, the user is signed out of the application and redirected to the login page.
