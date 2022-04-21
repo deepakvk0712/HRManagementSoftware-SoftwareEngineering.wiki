@@ -103,6 +103,12 @@ The form also allows the employee to leave feedback and also any parting thought
 
 ![notification](https://user-images.githubusercontent.com/90729944/164344227-f2169058-9e64-4488-aa09-47251df7feb4.gif)
 
+## Register New Employee
+
+### Register New Employee Demo
+
+![register-employee](https://user-images.githubusercontent.com/90729944/164344918-855248c4-b0f8-4087-aedc-7b484f26ab79.gif)
+
 # Profile Page
 
 The profile page is very useful in any application where there are interactions between users. The profile page allows the user to update certain information as soon as there is some change. These changes are stored in the backend and are immediately available for the company to view. The profile page allows the users to check the following information:
