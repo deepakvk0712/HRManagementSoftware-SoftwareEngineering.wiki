@@ -34,7 +34,7 @@ Let us now see each card/component in detail:
 
 ## Onboarding Form
 
-The form allows the user to enter information that is required for onboarding an employee. This information is stored in the backend for company records. It has the following required fields:
+The form allows the user to enter information that is required for onboarding an employee. This information is stored in the backend for company records. The new employees are required to provide this crucial information and this card will show up until the user submits the information successfully for the first time. It has the following required fields:
 
 * First Name
 * Last Name
@@ -58,7 +58,7 @@ The form allows the user to enter information that is required for onboarding an
 
 ## Financial Form
 
-The form allows the user to enter banking information that is needed for receiving salary and for tax purposes. This information is stored in the backend for company records. It has the following required fields:
+The form allows the user to enter banking information that is needed for receiving salary and for tax purposes. This information is stored in the backend for company records. The new employees are required to provide this crucial information and this card will show up until the user submits the information successfully for the first time. It has the following required fields:
 
 * Preferred Bank
 * Routing Number
@@ -67,7 +67,6 @@ The form allows the user to enter banking information that is needed for receivi
 ### Financial Demo
 
 ![financial](https://user-images.githubusercontent.com/90729944/164340480-8a9747be-4dd5-44df-b231-e54c49da2151.gif)
-
 
 The following section talks about the quick link cards provided on the landing page that allows a user to quickly request a leave or resign from his/her position in the company. Let us look at each of them in detail below:
 
@@ -101,13 +100,15 @@ The form also allows the employee to leave feedback and also any parting thought
 
 Designed and developed a notification component that allows an HR authorized account to send a notification to any employee in any of the departments or a normal user or a manager authorized account to send notifications to their team members. There is also a provision to mark any message as read, once the user has gone through them allowing to reduce read messages from cluttering the screen.
 
-This feature is vital as communication is crucial in any organization and helps to keep work flow smooth and team members informed.
+This feature is vital as communication is crucial in any organization and helps to keep the workflow smooth and team members informed.
 
 ### Notification Component Demo
 
 ![notification](https://user-images.githubusercontent.com/90729944/164344227-f2169058-9e64-4488-aa09-47251df7feb4.gif)
 
 ## Register New Employee
+
+This component is only available to an HR account. This component allows HR users to add new employee information to the database and create new profiles for the new employees. Once the HR submits the information of the new employee and furnishes their email ID, the employee receives an email with their user ID and a temporary password. Using this, the new employee can log in to the application for the first time.
 
 ### Register New Employee Demo
 
@@ -133,13 +134,12 @@ The profile page allows the user to update the following information:
 * Residential Address
 * City
 * State
-* Zip code
-* Description about themselves
+* Zipcode
+* Description of themselves
 
 ### Update Profile Information
 
 ![profile-update](https://user-images.githubusercontent.com/90729944/164341031-0448d3f2-2f9a-47f8-9492-c947a2657b25.gif)
-
 
 # About Page
 
