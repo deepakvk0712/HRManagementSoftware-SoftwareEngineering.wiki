@@ -178,6 +178,10 @@ This section is for all employees to take up training where the employee is requ
 
 ![training](https://user-images.githubusercontent.com/90729944/164343910-e79e8cdc-fcb3-4a1b-9c98-7f74cd475eca.gif)
 
-# Logout
+# Signout
 
-Once the user has completed their intended task on the portal, they can log out of the application by clicking on the "signout" button on the top right-hand corner of the screen, in the navigation bar. Upon clicking the "signout" button, the user is signed out of the application and redirected to the login page.
+Once the user has completed their intended task on the portal, they can log out of the application by clicking on the "sign out" button on the top right-hand corner of the screen, in the navigation bar. Upon clicking the "sign out" button, the user is signed out of the application and redirected to the login page.
+
+### Signout Demo
+
+![signout](https://user-images.githubusercontent.com/90729944/164345109-e9bfa66f-7cab-43a2-89a6-927075a59f29.gif)
