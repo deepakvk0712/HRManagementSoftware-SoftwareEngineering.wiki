@@ -22,8 +22,6 @@ First-time users are redirected to this page from the login page to change the t
 
 ![login-successful](https://user-images.githubusercontent.com/90729944/164339608-7fb78dde-481c-4e10-adc3-71bd51a69eb8.gif)
 
-
-
 # Dashboard Page
 
 The dashboard page is like the central hub of the user's account. It has quick links to apply for paid/unpaid leave or resign from the company. If the user is logging in for the first time and is yet to finish his/her onboarding process, the landing page will also contain two cards which on click show the onboarding form and financial form for the new employee to fill. These forms do not appear once they are submitted successfully. 
@@ -94,6 +92,10 @@ This card has a link at the bottom that brings up a popup form that allows the e
 * How would you rate your time at this company?
 
 The form also allows the employee to leave feedback and also any parting thoughts. There are three checkbox's that the employee needs to check before he/she can resign from their position. Finally, for legal purposes, the employee is asked to enter their full name and current date.
+
+### Resignation Demo
+
+![resignation](https://user-images.githubusercontent.com/90729944/164344567-1ecbcdc0-368a-4e58-b18d-7dd2f5451aaa.gif)
 
 # Notification Component
 
