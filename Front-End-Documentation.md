@@ -168,11 +168,11 @@ The card on the right allows the user to get some of their on-work statistics li
 
 # Payslip Page
 
-This page displays the logged in employee's all pay checks. If the employee wants to filter the pay checks based on a particular start and end date then that option is also there. In the start date and end date filter the dates can be selected and only the pay checks that fall within this start and end date are filtered and only those payslips are displayed. Also only if the employee is a manager he can view the pay check of all the employees working under him in his team. This is visible only if that login is from a manager. The manager also has the feature to update the salary of any of his team members. Only if the login is from a manager then this option is available.
+This page displays the logged-in employee's paychecks. If the employee wants to filter the paychecks based on a particular start and end date then that option is also there. In the start date and end date filter, the dates can be selected and only the paychecks that fall within this start and end date are filtered and only those payslips are displayed. Also only if the employee is a manager he can view the paycheck of all the employees working under him in his team. This is visible only if that login is from a manager. The manager also has the feature to update the salary of any of his team members. Only if the login is from a manager then this option is available.
 
 ### Payslip Demo
 
-![payslip](https://user-images.githubusercontent.com/90729944/164343612-45003946-990b-4ab5-ab53-2f5c4bdd9014.gif)
+![payslip-susu](https://user-images.githubusercontent.com/90729944/164360939-68ca65d5-8e1c-41ff-bcf1-f81855f5a097.gif)
 
 # Training Page
 
