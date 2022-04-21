@@ -6,9 +6,13 @@ If the user is a returning user (Not a first-time user), the user just needs to 
 
 On entering the credentials successfully a new session is created for the user and the user is redirected to the landing page. 
 
+### Login Successful
+
+![login-successful](https://user-images.githubusercontent.com/90729944/164339608-7fb78dde-481c-4e10-adc3-71bd51a69eb8.gif)
+
 # Change Password Page
 
-First-time users are redirected to this page from the login page to change the temporary password that is initially sent to the user's email address. The change password page allows the user to change their passwords. Required fields for changing password are:
+First-time users are redirected to this page from the login page to change the temporary password that is initially sent to the user's email address. The change password page allows the user to change their passwords. Required fields for changing the password are:
 
 * Username (The email ID present in the initial email sent to the user)
 * Current Password
@@ -17,10 +21,6 @@ First-time users are redirected to this page from the login page to change the t
 ### New User Login
 
 ![first-login](https://user-images.githubusercontent.com/90729944/164339257-cb9b5174-ab69-471d-8902-36ac6b5e557d.gif)
-
-### Login Successful
-
-![login-successful](https://user-images.githubusercontent.com/90729944/164339608-7fb78dde-481c-4e10-adc3-71bd51a69eb8.gif)
 
 # Dashboard Page
 
