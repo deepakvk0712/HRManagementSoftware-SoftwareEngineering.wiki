@@ -99,6 +99,10 @@ The form also allows the employee to leave feedback and also any parting thought
 
 # Notification Component
 
+Designed and developed a notification component that allows an HR authorized account to send a notification to any employee in any of the departments or a normal user or a manager authorized account to send notifications to their team members. There is also a provision to mark any message as read, once the user has gone through them allowing to reduce read messages from cluttering the screen.
+
+This feature is vital as communication is crucial in any organization and helps to keep work flow smooth and team members informed.
+
 ### Notification Component Demo
 
 ![notification](https://user-images.githubusercontent.com/90729944/164344227-f2169058-9e64-4488-aa09-47251df7feb4.gif)
