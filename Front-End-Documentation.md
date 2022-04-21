@@ -95,6 +95,12 @@ This card has a link at the bottom that brings up a popup form that allows the e
 
 The form also allows the employee to leave feedback and also any parting thoughts. There are three checkbox's that the employee needs to check before he/she can resign from their position. Finally, for legal purposes, the employee is asked to enter their full name and current date.
 
+# Notification Component
+
+### Notification Component Demo
+
+![notification](https://user-images.githubusercontent.com/90729944/164344227-f2169058-9e64-4488-aa09-47251df7feb4.gif)
+
 # Profile Page
 
 The profile page is very useful in any application where there are interactions between users. The profile page allows the user to update certain information as soon as there is some change. These changes are stored in the backend and are immediately available for the company to view. The profile page allows the users to check the following information:
