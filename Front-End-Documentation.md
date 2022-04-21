@@ -152,9 +152,13 @@ The card on the right allows the user to get some of their on-work statistics li
 
 This page displays the logged in employee's all pay checks. If the employee wants to filter the pay checks based on a particular start and end date then that option is also there. In the start date and end date filter the dates can be selected and only the pay checks that fall within this start and end date are filtered and only those payslips are displayed. Also only if the employee is a manager he can view the pay check of all the employees working under him in his team. This is visible only if that login is from a manager. The manager also has the feature to update the salary of any of his team members. Only if the login is from a manager then this option is available.
 
+### Payslip Demo
+
+![payslip](https://user-images.githubusercontent.com/90729944/164343612-45003946-990b-4ab5-ab53-2f5c4bdd9014.gif)
+
 # Training Page
 
-This section is for all employees to take up training where the employee is required to watch certain videos and should take a quiz after completing watching the training video. To pass this quiz a score of at-least 7 is needed out of the 10 questions quiz. If the employee has already taken the quiz and got a score needed to pass the quiz then only the score is displayed. If the employee has not taken the quiz then the questions are given to select answers from the choices. Once the quiz is completed the score is calculated and displayed on the screen.
+This section is for all employees to take up training where the employee is required to watch certain videos and should take a quiz after completing watching the training video. To pass this quiz a score of at least 7 is needed out of a possible 10. If the employee has already taken the quiz and got the score needed to pass the quiz then only the score is displayed. If the employee has not taken the quiz then the questions are given to select answers from the choices. Once the quiz is completed the score is calculated and displayed on the screen.
 
 # Logout
 
